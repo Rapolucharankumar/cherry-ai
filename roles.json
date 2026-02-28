@@ -1,0 +1,40 @@
+{
+    "AI Engineer": [
+        "python",
+        "machine learning",
+        "deep learning",
+        "nlp",
+        "pytorch",
+        "tensorflow",
+        "statistics"
+    ],
+    "Full Stack Developer": [
+        "html",
+        "css",
+        "javascript",
+        "react",
+        "node",
+        "mongodb",
+        "api"
+    ],
+    "Data Analyst": [
+        "python",
+        "sql",
+        "excel",
+        "power bi",
+        "statistics",
+        "data visualization"
+    ],
+    "UI/UX Designer": [
+        "figma",
+        "sketch",
+        "adobe xd",
+        "wireframing",
+        "prototyping",
+        "user research",
+        "usability testing",
+        "ui",
+        "ux",
+        "design systems"
+    ]
+}
